@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pathfinding visualizer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Find the way</h1>
+  <div class="seg" id="algo" role="radiogroup" aria-label="Algorithm"></div>
+  <p id="about"></p>
+</header>
+<div class="board"><canvas id="grid" aria-label="Grid of cells. Draw walls and mud, or drag the two markers."></canvas></div>
+<footer>
+  <div class="seg" id="brush" role="radiogroup" aria-label="What to draw"></div>
+  <button id="maze">Make a maze</button>
+  <button id="clear">Clear</button>
+  <button id="go" class="primary">Find path</button>
+</footer>
+<p id="status" role="status">Draw some walls, or make a maze. Drag the two markers to move them.</p>
+<script src="search.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

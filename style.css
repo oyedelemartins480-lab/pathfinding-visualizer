@@ -1,0 +1,22 @@
+:root { --bg: #eef1ea; --cell: #fbfcf9; --ink: #1d2a24; --muted: #54645b; --line: #cdd5cb; --wall: #2b3a33; --mud: #c9a27a; --seen: #a9d3f5; --path: #f0562b; --blue: #1d63d8; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--bg); color: var(--ink); font: 1rem/1.5 system-ui, "Segoe UI", sans-serif; display: flex; flex-direction: column; gap: 14px; height: 100dvh; min-height: 560px; padding: 18px clamp(12px, 3vw, 36px); }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; }
+h1 { font-size: 1.75rem; letter-spacing: -.025em; line-height: 1.1; }
+#about { color: var(--muted); flex: 1 1 280px; line-height: 1.35; }
+.seg { display: flex; background: #dde4da; border-radius: 12px; padding: 4px; }
+.seg button { border: 0; background: none; padding: 0 14px; min-height: 44px; border-radius: 9px; }
+.seg button[aria-checked=true] { background: var(--cell); box-shadow: 0 1px 3px rgb(29 42 36 / .2); }
+.seg i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: -1px; border: 1px solid rgb(0 0 0 / .18); }
+button { font: inherit; font-weight: 600; color: var(--ink); min-height: 48px; padding: 0 18px; border-radius: 12px; border: 1px solid var(--line); background: var(--cell); cursor: pointer; white-space: nowrap; }
+button:hover { border-color: var(--muted); } button:active { transform: scale(.98); }
+.primary { background: var(--blue); border-color: var(--blue); color: #fff; min-width: 140px; margin-left: auto; } .primary:hover { background: #154fb0; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.board { flex: 1; min-height: 0; display: grid; place-items: center; }
+canvas { touch-action: none; border-radius: 10px; cursor: crosshair; }
+footer { display: flex; flex-wrap: wrap; gap: 10px; }
+#status { min-height: 1.5em; color: var(--muted); font-variant-numeric: tabular-nums; } #status b { color: var(--ink); }
+@media (max-width: 640px) {
+  .seg { width: 100%; } .seg button { flex: 1; padding: 0 4px; font-size: .875rem; } #about { font-size: .9375rem; flex-basis: 100%; }
+  footer button:not(.seg button) { flex: 1; } .primary { margin: 0; order: 1; flex-basis: 100% !important; }
+}

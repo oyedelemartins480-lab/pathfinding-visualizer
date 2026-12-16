@@ -1,0 +1,1 @@
+{ "name": "pathfinding-visualizer", "private": true, "scripts": { "test": "node --test" }, "license": "MIT" }
